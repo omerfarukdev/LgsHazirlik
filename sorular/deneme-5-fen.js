@@ -1,5 +1,5 @@
 // Deneme 5 (Aylık deneme, 14 Eylül 2026 - 12 Şubat 2027 kapsamı) — Fen Bilimleri 4 yeni soru (kalan sorular bankadan gelir)
-// Asitler ve Bazlar + Kimyasal Değişim 1 (F.8.4.4.4), Katı + Sıvı Basıncı 1 (F.8.3.1.1), Kalıtım + DNA Modeli 1 (F.8.2.2.2), Maddenin Isı ile Etkileşimi 1 (F.8.4.5.3)
+// Asitler ve Bazlar + Kimyasal Değişim 1 (F.8.4.4.4), Katı + Sıvı Basıncı 1 (F.8.3.1.1), Kalıtım (çaprazlama şeması) 1 (F.8.2.2.2), Maddenin Isı ile Etkileşimi 1 (F.8.4.5.3)
 window.LGS_DENEME = window.LGS_DENEME || {};
 (window.LGS_DENEME["deneme-5"] = window.LGS_DENEME["deneme-5"] || []).push(
 {
@@ -93,29 +93,35 @@ Cevap D.`
   konu: "kalitim",
   kazanim: "F.8.2.2.2",
   zorluk: 4,
-  soru: `Bezelyede bakla rengini belirleyen genin iki çeşidi vardır: yeşil bakla geni (Y) baskın, sarı bakla geni (y) çekiniktir. Bir araştırmacı, bu iki genin baz diziliminin yalnızca altı bazlık kısa bir bölgede birbirinden farklı olduğunu bilmektedir. Araştırmacı, üç bezelye bitkisinin her birinde anneden ve babadan gelen bakla rengi genlerinin bu bölgesindeki bazları sırasıyla okuyup tabloya yazmıştır. 1. ve 2. bitkide okuma DNA'nın aynı zincirinden yapılmıştır. 3. bitkide ise bu zincirin tam karşısındaki zincir okunmuş, bazlar karşılarına geldikleri bazlarla aynı sırada yazılmıştır. 1. bitki sarı baklalıdır.
-(A: adenin, T: timin, G: guanin, C: sitozin)
+  soru: `Bir ziraat mühendisi, yerli bir bezelye çeşidini çoğaltırken hangi bitkiyi hangisiyle çaprazladığını bir deftere işlemektedir. Defterdeki üç çaprazlama aşağıdaki şemada gösterilmiştir. Şemada her daire bir bezelye bitkisidir. İki bitkiyi birleştiren yatay çizgi bu bitkilerin çaprazlandığını, o çizgiden aşağı inen çizgiler ise çaprazlamadan oluşan bitkilerden bazılarını göstermektedir.
+Bezelyede yuvarlak tohum geni baskın, buruşuk tohum geni çekiniktir. Bitkilerde mutasyon olmadığı kabul edilecektir.
 Buna göre;
-I. 2. bitki yeşil baklalıdır ve yeşil bakla genini babasından almıştır.
-II. 2. bitkinin annesi sarı baklalıdır.
-III. 1. bitki ile 3. bitki çaprazlanırsa oluşan yavruların hepsi 2. bitkiyle aynı genotipte olur.
+I. 3 numaralı bitki tohum şekli bakımından melez döldür.
+II. 4 numaralı bitki tohum şekli bakımından saf döldür.
+III. 6 numaralı bitki buruşuk tohumlu bir bitkiyle çaprazlanırsa oluşan bitkilerin yaklaşık yarısının buruşuk tohumlu olması beklenir.
 **yargılarından hangileri kesinlikle doğrudur?**`,
-  gorsel: `<table class="tablo"><tr><th>Bitki</th><th>Anneden gelen gende bölgedeki bazlar</th><th>Babadan gelen gende bölgedeki bazlar</th></tr><tr><td>1. bitki</td><td>T-A-C-A-G-A</td><td>T-A-C-A-G-A</td></tr><tr><td>2. bitki</td><td>T-A-C-A-G-A</td><td>T-A-C-G-G-A</td></tr><tr><td>3. bitki (karşı zincir)</td><td>A-T-G-C-C-T</td><td>A-T-G-C-C-T</td></tr></table>`,
+  gorsel: `<svg viewBox="0 0 560 325" role="img" aria-label="Çaprazlama şeması. Yuvarlak tohumlu 1 ve 2 numaralı bitkilerin çaprazlanmasından yuvarlak tohumlu 3 numaralı bitki oluşmuştur. Yuvarlak tohumlu 4 ile buruşuk tohumlu 5 numaralı bitkilerin çaprazlanmasından yuvarlak tohumlu 6 ve 7 numaralı bitkiler oluşmuştur. 3 ile 6 numaralı bitkilerin çaprazlanmasından yuvarlak tohumlu 8 ve buruşuk tohumlu 9 numaralı bitkiler oluşmuştur.">
+<g stroke="currentColor" stroke-width="2" fill="none"><line x1="108" y1="60" x2="172" y2="60"/><line x1="140" y1="60" x2="140" y2="132"/><line x1="388" y1="60" x2="452" y2="60"/><line x1="420" y1="60" x2="420" y2="105"/><line x1="370" y1="105" x2="470" y2="105"/><line x1="370" y1="105" x2="370" y2="132"/><line x1="470" y1="105" x2="470" y2="132"/><line x1="158" y1="150" x2="352" y2="150"/><line x1="255" y1="150" x2="255" y2="200"/><line x1="205" y1="200" x2="305" y2="200"/><line x1="205" y1="200" x2="205" y2="227"/><line x1="305" y1="200" x2="305" y2="227"/></g>
+<g stroke="currentColor" stroke-width="2" fill="none"><circle cx="90" cy="60" r="18"/><circle cx="190" cy="60" r="18"/><circle cx="370" cy="60" r="18"/><circle cx="140" cy="150" r="18"/><circle cx="370" cy="150" r="18"/><circle cx="470" cy="150" r="18"/><circle cx="205" cy="245" r="18"/><circle cx="150" cy="298" r="9"/></g>
+<g stroke="currentColor" stroke-width="2" fill="var(--vurgu)"><circle cx="470" cy="60" r="18"/><circle cx="305" cy="245" r="18"/><circle cx="350" cy="298" r="9"/></g>
+<g font-size="16" font-weight="bold" fill="currentColor" text-anchor="middle"><text x="90" y="34">1</text><text x="190" y="34">2</text><text x="370" y="34">4</text><text x="470" y="34">5</text><text x="108" y="156">3</text><text x="402" y="156">6</text><text x="502" y="156">7</text><text x="173" y="251">8</text><text x="337" y="251">9</text></g>
+<g font-size="14" fill="currentColor"><text x="166" y="303">Yuvarlak tohumlu bitki</text><text x="366" y="303">Buruşuk tohumlu bitki</text></g>
+</svg>`,
   secenekler: ["Yalnız I", "I ve III", "II ve III", "I, II ve III"],
   dogru: 1,
   hatalar: [
-    "Karşı zinciri çevirmeme: 3. bitkideki A-T-G-C-C-T dizisi karşı zincirden okunmuştur. A'nın karşısına T, G'nin karşısına C yazınca T-A-C-G-G-A elde edilir; bu, yeşil bakla genidir. 3. bitki YY olduğundan yavruların hepsi Yy olur; III de doğrudur.",
+    "6 numaralı bitkinin genotipi belirsiz sanıldı: 6 yuvarlak tohumlu olduğu için saf döl (YY) de olabileceği düşünüldü. Oysa atası 5 buruşuk tohumludur (yy) ve 6'ya yalnızca y geni verebilir; 6 kesinlikle Yy'dir. Yy × yy çaprazlamasında oluşan bitkilerin yaklaşık yarısının buruşuk tohumlu olması beklenir; III de doğrudur.",
     null,
-    "Sütunları karıştırma ve fazla varsayım: 2. bitkide yeşil bakla geni baba sütunundadır, I doğrudur. Annenin y geni vermesi onun sarı baklalı olduğunu göstermez; anne Yy de olabilir, II kesin değildir.",
-    "Fazla varsayım: anne 2. bitkiye y geni vermiştir ama annenin öteki geni bilinmiyor. Anne yy (sarı baklalı) da Yy (yeşil baklalı) da olabilir; II kesin değildir."
+    "Yalnızca atalara bakma ve az sayıda yavrudan hüküm verme: 9 buruşuk tohumlu olduğu için 3 kesinlikle melezdir, I doğrudur. 6 ile 7'nin yuvarlak tohumlu olması ise 4'ün saf döl olduğunu göstermez; melez bir bitki de yavrularına baskın genini vermiş olabilir, II kesin değildir.",
+    "Az sayıda yavrudan hüküm verme: şemada 4 ile 5'in çaprazlanmasından oluşan bitkilerin yalnızca ikisi gösterilmiştir. 4 melez olsa da bu iki yavruya yuvarlak tohum genini vermiş olabilir; II kesin değildir."
   ],
-  aciklama: `Gen, DNA'nın bir özelliği belirleyen bölümüdür; bir geni ötekinden ayıran şey baz dizilimidir. DNA'nın iki zincirinde A'nın karşısına T, G'nin karşısına C gelir. Genotip canlının taşıdığı gen çiftidir; iki gen aynıysa saf döl, farklıysa melez döl denir. Çekinik özellik ancak iki çekinik gen bir aradayken görülür.
-Adım 1: 1. bitki sarı baklalıdır; sarı bakla çekinik olduğundan genotipi yy'dir. Bu bitkinin iki geninde de bölge T-A-C-A-G-A'dır. Demek ki T-A-C-A-G-A dizisi y genine aittir. İki gen yalnızca bu bölgede ayrıldığına göre öteki dizi, yani T-A-C-G-G-A, Y genine aittir.
-Adım 2: 2. bitki anneden T-A-C-A-G-A (y), babadan T-A-C-G-G-A (Y) almıştır. Genotipi Yy'dir; baskın geni taşıdığı için yeşil baklalıdır ve bu geni babasından almıştır. I doğrudur.
-Adım 3: Anne 2. bitkiye y geni vermiştir ama annenin öteki geni tabloda yoktur. Anne yy ise sarı baklalı, Yy ise yeşil baklalıdır. II kesin değildir.
-Adım 4: 3. bitkinin okuması karşı zincirdendir. A-T-G-C-C-T dizisinin karşısına T-A-C-G-G-A gelir; bu, Y genidir. İki gen de aynı olduğundan 3. bitki YY'dir.
-Adım 5: yy × YY çaprazlamasında her yavru bir atadan y, ötekinden Y alır. Yavruların hepsi Yy olur; bu, 2. bitkinin genotipidir. III doğrudur.
-Sık yapılan hata: Bir atanın yavruya çekinik gen vermesinden o atanın çekinik özellikte olduğu sonucunu çıkarmak. Melez bir ata da yavrusuna çekinik gen verebilir.
+  aciklama: `Genotip, canlının bir özellik için taşıdığı gen çiftidir. İki gen aynıysa canlı saf döl, farklıysa melez döldür. Çekinik özellik ancak iki gen de çekinikse görülür. Yavru, gen çiftindeki genlerin birini bir atasından, ötekini öbür atasından alır. Yuvarlak tohum genine Y, buruşuk tohum genine y diyelim.
+Adım 1: Şemadaki dolu daireleri genotipe çevir. 5 ve 9 numaralı bitkiler buruşuk tohumludur; ikisinin de genotipi yy'dir.
+Adım 2 (I): 9 numaralı bitki, 3 ile 6'nın yavrusudur ve iki y geninden birini 3'ten almıştır. Demek ki 3, y geni taşır. 3 yuvarlak tohumlu olduğuna göre Y geni de taşır; genotipi Yy'dir. I doğrudur. 3'ün atalarına (1 ve 2) bakarak bu sonuca varamazsın; yavrusuna bakman gerekir.
+Adım 3 (II): 4 numaralı bitki yuvarlak tohumludur; genotipi YY ya da Yy olabilir. 6 ve 7'ye Y geni vermiştir ama öteki geninin ne olduğunu gösteren bir bilgi yoktur. Melez bir bitki de yavrularına Y geni verebilir; üstelik şemada yavruların yalnızca bir bölümü gösterilmiştir. II kesin değildir.
+Adım 4 (III): 5 numaralı bitki yy olduğundan 6'ya yalnızca y geni verebilir. 6 yuvarlak tohumlu olduğuna göre öteki geni Y'dir; genotipi Yy'dir. Yy × yy çaprazlamasında oluşan bitkilerin yarısının Yy (yuvarlak tohumlu), yarısının yy (buruşuk tohumlu) olması beklenir. III doğrudur.
+Sağlama: 3 ile 6'nın ikisi de Yy'dir. Yy × Yy çaprazlamasından hem yuvarlak tohumlu (8) hem buruşuk tohumlu (9) bitkiler oluşabilir; şema bununla uyumludur.
+Sık yapılan hata: Baskın özellikteki bir bitkinin genotipini yalnızca atalarına bakarak bulmaya çalışmak. Çekinik özellikte bir yavrusu olan bitki, baskın özellikte olsa bile kesinlikle melezdir.
 Cevap B.`
 },
 {
